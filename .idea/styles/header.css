@@ -1,0 +1,129 @@
+.header {
+    display: flex;
+    height: 80px;
+    padding: 10px calc(var(--indent) / 2);
+    align-items: center;
+    align-content: center;
+    gap: 20px;
+    color:  var(--tt);
+    text-transform: uppercase;
+    background-color: black;
+}
+
+.header__logo,
+.header__nav,
+.header__search,
+.header__auth {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.header__logo {
+    margin-right: 30px;
+}
+
+.header__logo-image path {
+    fill: var(--tt);
+    transition: fill 0.3s ease;
+}
+
+.header__logo-image:hover {
+    cursor: pointer;
+    fill: var(--accent); !important;
+}
+
+.header__logo-image:hover path {
+    cursor: pointer;
+    fill: var(--accent); !important;
+}
+
+.header__list {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 26px;
+}
+
+.header__link {
+    position: relative;
+    padding: 16px 0;
+    text-decoration: none;
+    color: white;
+    transition: color 0.3s ease;
+}
+
+.header__link:hover,
+.header__auth-button:hover {
+    cursor: pointer;
+    color: var(--accent);
+}
+
+.header__search {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 18px;
+    box-shadow: var(--bsh);
+}
+
+.header__search-input {
+    color: var(--tt);
+    caret-color: white;
+    font-size: 16px;
+    height: 40px;
+    min-width: 40px;
+    max-width: 180px;
+    line-height: 40px;
+    padding: 0px 20px 0px 20px;
+    border-radius: 18px;
+    border: none;
+    background: transparent;
+}
+
+.header__search-input::placeholder {
+    opacity: 1
+}
+
+.header__search-input:focus {
+    outline: transparent;
+}
+
+.header__search-button {
+    margin-right: 10px;
+    background-color: transparent;
+    border: none;
+}
+
+.header__search-button:hover {
+    cursor: pointer;
+}
+
+.header__search-icon {
+    height: 20px;
+    width: 20px;
+}
+
+.header__auth-button {
+    display: flex;
+    align-items: center;
+    color: white;
+    font-size: 16px;
+    text-transform: uppercase;
+    font-weight: 700;
+    background-color: transparent;
+    border: none;
+    gap: 12px;
+    transition: color 0.3s ease;
+}
+
+.header__logo-image {
+    width: 190px;
+    height: 60px;
+}
+
+.header__auth-button::before {
+    content: url('../assets/auth.svg');
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+}

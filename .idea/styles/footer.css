@@ -1,0 +1,85 @@
+.speedbar {
+    display: flex;
+    flex-direction: row;
+    background-color: var(--bg-2);
+    padding: 30px 90px;
+}
+
+.speedbar__link {
+    color: var(--tt);
+    text-decoration: none;
+    font-weight: 400;
+}
+
+.speedbar .speedbar__link {
+    font-family: "Manrope", sans-serif;
+    font-size: 0.875rem;
+    font-weight: 400;
+    color: var(--tt);
+    letter-spacing: .02em;
+}
+
+.speedbar .speedbar__link:last-child {
+    color: var(--tt-3);
+}
+
+.speedbar .speedbar__link:not(:last-child)::after {
+    content: "»";
+    display: inline-block;
+    margin: 0 6px;
+    color: var(--tt-3);
+
+}
+
+.footer__top {
+    display: flex;
+    align-items: center;
+    height: 80px;
+}
+
+.footer__list {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+}
+
+.footer__item {
+    list-style: none;
+}
+
+.footer__link {
+    position: relative;
+    padding: 16px 0;
+    text-decoration: none;
+    color: var(--tt);
+    text-transform: uppercase;
+    margin: 0;
+    transition: color 0.3s ease;
+}
+
+.footer__link:hover {
+    color: var(--accent);
+}
+
+.footer__copyright-holder {
+    font-family: 'Manrope', sans-serif;
+    font-weight: 400;
+    font-size: 0.875rem;
+    text-transform: none;
+    margin-left: auto;
+}
+
+.footer__copyright {
+    font-family: 'Manrope', sans-serif;
+    font-weight: 400;
+    font-size: 0.875rem;
+    color: #ccc;
+    margin: 25px 0 0;
+}
+
+.footer {
+    background-color: var(--bg-4);
+    padding: 40px 90px 20px;
+}
